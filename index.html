@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Single Column Web Page</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<div id="wrap">
+	<header>
+		<h1>cocktail Title</h1>
+		<input type="checkbox" id="navBtn">
+		<label for="navBtn" class="open"><span></span></label>
+		<nav>
+			<ul>
+				<li><a href="#">HOME</a></li>
+				<li><a href="#">グッズ</a></li>
+				<li><a href="#">キャラクター</a></li>
+				<li><a href="#">about</a></li>
+			</ul>
+		</nav>
+		<picture>
+			<source media="(max-width: 599px)" srcset="images/square.png">
+			<source media="(min-width: 640px)" srcset="images/名称未設定-5.png">
+			<img src="images/名称未設定-5.png" alt="メインビジュアル">
+		</picture>
+	</header>
+
+	<main>
+		<section class="sec01">
+			<h2>グッズ</h2>
+			<p>グッズはこちら→</p>
+		</section>
+		<section class="sec02">
+			<h2>キャラクター紹介</h2>
+			<p>カクテルを擬人化したキャラの紹介→</p>
+		</section>
+		<section class="sec03">
+			<div class="container">
+				<img src="images/square.png" alt="">
+				<img src="images/square.png" alt="">
+				<img src="images/square.png" alt="">
+				<img src="images/square.png" alt="">
+				<img src="images/square.png" alt="">
+				<img src="images/square.png" alt="">
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>© My Site </p>
+	</footer>
+</div>
+</body>
+
+</html>
